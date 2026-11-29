@@ -1,0 +1,148 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eef1f6;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* CONTAINER PRINCIPAL */
+
+.container {
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+
+    text-align: center;
+}
+
+/* CABEÇALHO */
+
+.container header h1 {
+    color: #243b64;
+    margin-bottom: 10px;
+}
+
+.container header p {
+    color: #64748b;
+   
+}
+
+/* FORMULÁRIO */
+
+#formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+#formulario input {
+    width: 100%;
+    max-width: 300px;
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#formulario input:focus {
+    border-color: #243b64;
+}
+
+#formulario button {
+    padding: 12px 24px;
+    cursor: pointer;
+
+    background-color: #243b64;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#formulario button:hover {
+    background-color: #36558a;
+}
+
+#formulario button:disabled {
+    background-color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* RESULTADO DA BUSCA */
+
+#resultado {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#resultado h3 {
+    color: #09bd36;
+    margin-top: 0;
+}
+
+#resultado p {
+    padding: 8px 0;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* ACESSIBILIDADE */
+
+#formulario input:focus-visible,
+#formulario button:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    
+    body{
+        justify-content: flex-start;
+    }
+    .container {
+        padding: 20px;
+    }
+
+    #formulario input,
+    #formulario button {
+        width: 100%;
+    }
+
+}

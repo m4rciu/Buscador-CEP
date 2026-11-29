@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Buscador de CEP | Consulta de Endereços</title>
+
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <section class="container">
+            
+            <header>
+                <h1>Buscador de CEP</h1>
+                <p>Encontre o endereço desejado utilizando o CEP</p>
+            </header>
+        
+            <main> 
+            
+                <h2>Consultar endereço</h2>
+                
+                <form id="formulario">
+                    <label for="cep">Digite seu CEP:</label>
+                    <input 
+                        id="cep"
+                        name="cep"
+                        type="text"
+                        placeholder="Ex: 12345678"
+                        maxlength="8"
+                        inputmode="numeric"
+                        required
+                    >
+                    <button type="submit">Pesquisar</button>
+                </form>
+
+                <div id="resultado" aria-live="polite"></div>
+
+            </main>
+        
+        </section> 
+         
+        <footer>
+            <p>Desenvolvido por Márcio Oliveira</p>
+            <p>Projeto acadêmico - 2026</p>
+         </footer>
+
+        <script type="module" src="./JAVA_SCRIPT/main.js"></script>
+
+    </body>
+</html>
