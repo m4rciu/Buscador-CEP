@@ -34,7 +34,7 @@ Buscador_CEP/
 │
 ├── index.html
 │
-├── css/
+├── CSS/
 │   └── style.css
 │
 └── JAVA_SCRIPT/
